@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Students</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+
+<body>
+
+    <!-- opiskelijalistaus -->
+
+    <h2>Welcome to the Haaga-Helia!</h2>
+    <table>
+        <!--  <tr>
+            <th>Etunimi</th>
+            <th>Sukunimi</th>
+        </tr> -->
+
+        <tr th:each="opiskelija : ${opiskelijat}">
+            <td th:text="${opiskelija.firstname}"></td>
+            <td th:text="${opiskelija.lastname}"></td>
+        </tr>
+    </table>
+
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Welcome</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+
+<body>
+
+    <h1 th:if="${ika} > 18">Welcome <span th:text="${nimi}"></span>!</h1>
+
+    <h1 th:if="${ika} <= 18">You are too young!</h1>
+
+    <!-- 
+    <h1 th:text="'Hello ' + ${nimi}">Hello</h1>
+    
+
+    <div th:if="${ika} &gt; 18">
+        <h1 th:text="'Welcome ' + ${nimi} + '!'">Hello</h1>
+    </div>
+
+    <div th:if="${ika} &lt; 19">
+        <h1 th:text="'You are too young!'">Hello</h1>
+    </div>
+
+ -->
+
+</body>
+
+</html>
